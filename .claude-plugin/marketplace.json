@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "smart-terminal",
+  "owner": {
+    "name": "State Change",
+    "url": "https://github.com/statechange"
+  },
+  "plugins": [
+    {
+      "name": "smart-terminal-agent-state",
+      "source": "./smart-terminal",
+      "description": "Reports Claude Code lifecycle state to Smart Terminal's per-tab agent badge by appending to ~/.smartterm/agent-state.jsonl. Replaces Smart Terminal's legacy settings.json hook injection (#48)."
+    }
+  ]
+}
