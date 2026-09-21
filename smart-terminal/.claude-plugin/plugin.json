@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "smart-terminal-agent-state",
   "displayName": "Smart Terminal — Agent State",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Reports Claude Code lifecycle state (running / blocked / ready) to Smart Terminal's per-tab agent badge by appending one JSON line per event to ~/.smartterm/agent-state.jsonl. The transport (tail-over-SSH) and the badge UI live in the Smart Terminal app. This plugin is the producer end.",
   "author": {
     "name": "State Change",
